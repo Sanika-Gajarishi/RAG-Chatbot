@@ -323,7 +323,7 @@ The project includes a Streamlit interface that allows users to:
 # Installation
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/Sanika-Gajarishi/RAG-Chatbot>
 
 cd Rag-Assignment
 
